@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سوق ديمو - مثل حراج</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+
+<title>تصفح الإعلانات — سوق ديمو</title>
+</head>
+<body>
+
+<div class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="الرئيسية">
+        <div class="logo"></div>
+        <div>سوق ديمو</div>
+      </a>
+
+      <div class="searchbar" title="بحث">
+        <span>🔎</span>
+        <input id="topSearch" placeholder="ابحث عن سيارات، عقار، أجهزة..." />
+        <button class="btn" id="topSearchBtn">بحث</button>
+      </div>
+
+      <div class="nav-actions">
+        <a class="btn primary" href="post.html">+ أضف إعلان</a>
+        <button class="btn" id="loginBtn">تسجيل</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="loginModal" aria-hidden="true">
+  <div class="box">
+    <button class="close" id="closeModal" aria-label="إغلاق">✕</button>
+    <h3>تسجيل الدخول (ديمو)</h3>
+    <p class="small-note">هذه واجهة فقط. لا يوجد تسجيل فعلي في الديمو.</p>
+    <label style="display:block;font-weight:800;margin:10px 0 6px">رقم الجوال أو الإيميل</label>
+    <input style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:12px" placeholder="example@email.com" />
+    <button class="btn primary" style="width:100%;margin-top:12px" onclick="document.getElementById('loginModal').style.display='none'">دخول</button>
+  </div>
+</div>
+
+<div class="toast"><div class="t">—</div></div>
+
+
+<div class="container" style="padding-top:16px">
+  <div class="section-title">
+    <h2>النتائج</h2>
+    <span id="count">—</span>
+  </div>
+
+  <div class="grid">
+    <div class="col-4">
+      <div class="filters" id="filters">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px">
+          <div class="pill">فلاتر</div>
+          <button class="btn" id="reset">إعادة</button>
+        </div>
+
+        <label>بحث</label>
+        <input id="q" placeholder="مثال: كامري، شقة، آيفون..." />
+
+        <label>القسم</label>
+        <select id="cat"></select>
+
+        <label>المدينة</label>
+        <select id="city"></select>
+
+        <div class="row">
+          <div>
+            <label>السعر من</label>
+            <input id="min" inputmode="numeric" placeholder="0" />
+          </div>
+          <div>
+            <label>السعر إلى</label>
+            <input id="max" inputmode="numeric" placeholder="50000" />
+          </div>
+        </div>
+
+        <label>الترتيب</label>
+        <select id="sort">
+          <option value="new">الأحدث</option>
+          <option value="price_asc">الأقل سعراً</option>
+          <option value="price_desc">الأعلى سعراً</option>
+          <option value="views">الأكثر مشاهدة</option>
+        </select>
+
+        <label style="display:flex; gap:10px; align-items:center; margin-top:12px">
+          <input type="checkbox" id="fav" />
+          <span>عرض المفضلة فقط</span>
+        </label>
+
+        <p class="small-note" style="margin-top:12px">
+          الديمو يعتمد على بيانات ثابتة (data.json).
+        </p>
+      </div>
+    </div>
+
+    <div class="col-8">
+      <div class="grid" id="results"></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:space-between; align-items:center">
+      <div>© سوق ديمو — واجهة تجريبية مثل حراج</div>
+      <div class="small-note">ملاحظة: هذا ديمو بدون باكند/قاعدة بيانات</div>
+    </div>
+  </div>
+</div>
+<script src="assets/data-embedded.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

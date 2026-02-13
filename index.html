@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سوق ديمو - مثل حراج</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+
+</head>
+<body>
+
+<div class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="الرئيسية">
+        <div class="logo"></div>
+        <div>سوق ديمو</div>
+      </a>
+
+      <div class="searchbar" title="بحث">
+        <span>🔎</span>
+        <input id="topSearch" placeholder="ابحث عن سيارات، عقار، أجهزة..." />
+        <button class="btn" id="topSearchBtn">بحث</button>
+      </div>
+
+      <div class="nav-actions">
+        <a class="btn primary" href="post.html">+ أضف إعلان</a>
+        <button class="btn" id="loginBtn">تسجيل</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="loginModal" aria-hidden="true">
+  <div class="box">
+    <button class="close" id="closeModal" aria-label="إغلاق">✕</button>
+    <h3>تسجيل الدخول (ديمو)</h3>
+    <p class="small-note">هذه واجهة فقط. لا يوجد تسجيل فعلي في الديمو.</p>
+    <label style="display:block;font-weight:800;margin:10px 0 6px">رقم الجوال أو الإيميل</label>
+    <input style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:12px" placeholder="example@email.com" />
+    <button class="btn primary" style="width:100%;margin-top:12px" onclick="document.getElementById('loginModal').style.display='none'">دخول</button>
+  </div>
+</div>
+
+<div class="toast"><div class="t">—</div></div>
+
+
+<div class="hero">
+  <div class="container">
+    <div class="hero-card">
+      <div class="grid">
+        <div class="col-8">
+          <h1 style="margin:0 0 8px; font-size:22px">بيع واشتري بسهولة — ديمو واجهة مثل حراج</h1>
+          <p style="margin:0; color:var(--sub); font-weight:650; line-height:1.7">
+            هذا نموذج واجهة جاهز: تصنيفات، بحث، نتائج، صفحة إعلان، وإضافة إعلان (ديمو).
+          </p>
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="browse.html">تصفح الإعلانات</a>
+            <a class="btn" href="post.html">أضف إعلان (ديمو)</a>
+            <a class="btn ghost" href="browse.html?fav=1">المفضلة</a>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="panel">
+            <h3>سريع</h3>
+            <div class="kv">
+              <div><b>بحث</b><br/>فلترة وترتيب</div>
+              <div><b>صفحة إعلان</b><br/>صور + تواصل</div>
+              <div><b>مفضلة</b><br/>تخزين محلي</div>
+              <div><b>إضافة إعلان</b><br/>نموذج ديمو</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">
+      <h2>التصنيفات</h2>
+      <span>اختر قسم</span>
+    </div>
+    <div class="grid" id="categories"></div>
+
+    <div class="section-title">
+      <h2>أحدث الإعلانات</h2>
+      <span><a href="browse.html" class="pill">عرض الكل →</a></span>
+    </div>
+    <div class="grid" id="latest" style="align-items:stretch"></div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:space-between; align-items:center">
+      <div>© سوق ديمو — واجهة تجريبية مثل حراج</div>
+      <div class="small-note">ملاحظة: هذا ديمو بدون باكند/قاعدة بيانات</div>
+    </div>
+  </div>
+</div>
+<script src="assets/data-embedded.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

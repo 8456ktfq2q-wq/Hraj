@@ -1,0 +1,1145 @@
+{
+  "categories": [
+    {
+      "id": "cars",
+      "name": "سيارات",
+      "icon": "🚗"
+    },
+    {
+      "id": "realestate",
+      "name": "عقار",
+      "icon": "🏠"
+    },
+    {
+      "id": "devices",
+      "name": "أجهزة",
+      "icon": "📱"
+    },
+    {
+      "id": "services",
+      "name": "خدمات",
+      "icon": "🛠️"
+    },
+    {
+      "id": "furniture",
+      "name": "أثاث",
+      "icon": "🛋️"
+    }
+  ],
+  "cities": [
+    "الرياض",
+    "جدة",
+    "الدمام",
+    "مكة",
+    "المدينة",
+    "الخبر",
+    "الطائف",
+    "أبها"
+  ],
+  "listings": [
+    {
+      "id": "L1000",
+      "category": "services",
+      "categoryName": "خدمات",
+      "city": "الرياض",
+      "district": "الشاطئ",
+      "title": "تصميم بحالة ممتازة",
+      "price": 0,
+      "negotiable": false,
+      "views": 1808,
+      "created": "2026-01-21",
+      "seller": {
+        "name": "نورة",
+        "verified": true,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1001",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "مكة",
+      "district": "النرجس",
+      "title": "مكتب نظيف",
+      "price": 0,
+      "negotiable": true,
+      "views": 1819,
+      "created": "2026-01-18",
+      "seller": {
+        "name": "سارة",
+        "verified": true,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1002",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "المدينة",
+      "district": "المروج",
+      "title": "كنب بحالة ممتازة",
+      "price": 150,
+      "negotiable": true,
+      "views": 2320,
+      "created": "2026-02-13",
+      "seller": {
+        "name": "سارة",
+        "verified": true,
+        "memberSince": "2025"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1003",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "الدمام",
+      "district": "الروضة",
+      "title": "شقة بحالة ممتازة",
+      "price": 0,
+      "negotiable": false,
+      "views": 522,
+      "created": "2026-01-20",
+      "seller": {
+        "name": "سارة",
+        "verified": true,
+        "memberSince": "2022"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1004",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "المدينة",
+      "district": "العليا",
+      "title": "سماعات مستعمل",
+      "price": 35000,
+      "negotiable": false,
+      "views": 904,
+      "created": "2026-01-26",
+      "seller": {
+        "name": "عبدالله",
+        "verified": false,
+        "memberSince": "2018"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1005",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "أبها",
+      "district": "الروضة",
+      "title": "كورولا نظيف",
+      "price": 65000,
+      "negotiable": false,
+      "views": 1529,
+      "created": "2026-02-04",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2024"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1006",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "أبها",
+      "district": "النرجس",
+      "title": "فيلا مستعمل",
+      "price": 2200,
+      "negotiable": false,
+      "views": 1491,
+      "created": "2026-01-20",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": true,
+        "memberSince": "2022"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1007",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "الرياض",
+      "district": "الملز",
+      "title": "شقة مستعمل",
+      "price": 9800,
+      "negotiable": false,
+      "views": 958,
+      "created": "2026-01-15",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2019"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1008",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الدمام",
+      "district": "النرجس",
+      "title": "دولاب مستعمل",
+      "price": 500,
+      "negotiable": true,
+      "views": 1027,
+      "created": "2026-01-30",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": true,
+        "memberSince": "2019"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1009",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الخبر",
+      "district": "الروضة",
+      "title": "كنب جديد",
+      "price": 500,
+      "negotiable": false,
+      "views": 70,
+      "created": "2026-01-26",
+      "seller": {
+        "name": "نورة",
+        "verified": true,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1010",
+      "category": "services",
+      "categoryName": "خدمات",
+      "city": "الدمام",
+      "district": "العليا",
+      "title": "كهربائي مستعمل",
+      "price": 250,
+      "negotiable": false,
+      "views": 610,
+      "created": "2026-01-24",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": false,
+        "memberSince": "2020"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1011",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "المدينة",
+      "district": "النرجس",
+      "title": "استراحة مستعمل",
+      "price": 1200,
+      "negotiable": false,
+      "views": 280,
+      "created": "2026-01-15",
+      "seller": {
+        "name": "سارة",
+        "verified": true,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1012",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "الدمام",
+      "district": "النرجس",
+      "title": "لاب توب مستعمل",
+      "price": 65000,
+      "negotiable": true,
+      "views": 2079,
+      "created": "2026-01-26",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": true,
+        "memberSince": "2017"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1013",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "الخبر",
+      "district": "المروج",
+      "title": "شقة بحالة ممتازة",
+      "price": 35000,
+      "negotiable": true,
+      "views": 91,
+      "created": "2026-02-12",
+      "seller": {
+        "name": "خالد",
+        "verified": false,
+        "memberSince": "2019"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1014",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الدمام",
+      "district": "الملز",
+      "title": "طاولة طعام مستعمل",
+      "price": 9800,
+      "negotiable": true,
+      "views": 1169,
+      "created": "2026-02-11",
+      "seller": {
+        "name": "سارة",
+        "verified": false,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1015",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "أبها",
+      "district": "الروضة",
+      "title": "فورد إكسبلورر ممتاز",
+      "price": 1200,
+      "negotiable": true,
+      "views": 1609,
+      "created": "2026-01-24",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2022"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1016",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الدمام",
+      "district": "الروضة",
+      "title": "غرفة نوم جديد",
+      "price": 1200,
+      "negotiable": true,
+      "views": 1922,
+      "created": "2026-01-18",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": false,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1017",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الرياض",
+      "district": "النهضة",
+      "title": "كنب مستعمل",
+      "price": 15000,
+      "negotiable": true,
+      "views": 998,
+      "created": "2026-01-16",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": true,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1018",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "المدينة",
+      "district": "العليا",
+      "title": "غرفة نوم ممتاز",
+      "price": 35000,
+      "negotiable": true,
+      "views": 1505,
+      "created": "2026-01-29",
+      "seller": {
+        "name": "فهد",
+        "verified": false,
+        "memberSince": "2024"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1019",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "أبها",
+      "district": "الشاطئ",
+      "title": "أكورد جديد",
+      "price": 15000,
+      "negotiable": false,
+      "views": 1922,
+      "created": "2026-02-01",
+      "seller": {
+        "name": "سارة",
+        "verified": false,
+        "memberSince": "2020"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1020",
+      "category": "services",
+      "categoryName": "خدمات",
+      "city": "مكة",
+      "district": "النرجس",
+      "title": "سباك بحالة ممتازة",
+      "price": 150,
+      "negotiable": false,
+      "views": 1610,
+      "created": "2026-01-27",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": true,
+        "memberSince": "2018"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1021",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الدمام",
+      "district": "النرجس",
+      "title": "كورولا نظيف",
+      "price": 15000,
+      "negotiable": false,
+      "views": 411,
+      "created": "2026-01-26",
+      "seller": {
+        "name": "فهد",
+        "verified": true,
+        "memberSince": "2019"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1022",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "الطائف",
+      "district": "المروج",
+      "title": "أرض نظيف",
+      "price": 0,
+      "negotiable": true,
+      "views": 2066,
+      "created": "2026-01-16",
+      "seller": {
+        "name": "نورة",
+        "verified": false,
+        "memberSince": "2017"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1023",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الخبر",
+      "district": "السلامة",
+      "title": "مكتب ممتاز",
+      "price": 9800,
+      "negotiable": true,
+      "views": 296,
+      "created": "2026-01-20",
+      "seller": {
+        "name": "سارة",
+        "verified": false,
+        "memberSince": "2017"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1024",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "الدمام",
+      "district": "النهضة",
+      "title": "آيباد جديد",
+      "price": 500,
+      "negotiable": true,
+      "views": 1544,
+      "created": "2026-01-19",
+      "seller": {
+        "name": "خالد",
+        "verified": false,
+        "memberSince": "2024"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1025",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "الدمام",
+      "district": "الشاطئ",
+      "title": "مكتب بحالة ممتازة",
+      "price": 150,
+      "negotiable": false,
+      "views": 1777,
+      "created": "2026-02-02",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1026",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "أبها",
+      "district": "العليا",
+      "title": "فيلا مستعمل",
+      "price": 1200,
+      "negotiable": true,
+      "views": 1807,
+      "created": "2026-02-02",
+      "seller": {
+        "name": "نورة",
+        "verified": true,
+        "memberSince": "2019"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1027",
+      "category": "services",
+      "categoryName": "خدمات",
+      "city": "الدمام",
+      "district": "الشاطئ",
+      "title": "كهربائي مستعمل",
+      "price": 0,
+      "negotiable": true,
+      "views": 452,
+      "created": "2026-01-27",
+      "seller": {
+        "name": "خالد",
+        "verified": false,
+        "memberSince": "2017"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1028",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الدمام",
+      "district": "المروج",
+      "title": "أكورد ممتاز",
+      "price": 800,
+      "negotiable": false,
+      "views": 2383,
+      "created": "2026-02-12",
+      "seller": {
+        "name": "عبدالله",
+        "verified": false,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1029",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "مكة",
+      "district": "الملز",
+      "title": "كامري مستعمل",
+      "price": 9800,
+      "negotiable": false,
+      "views": 400,
+      "created": "2026-01-18",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": true,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1030",
+      "category": "realestate",
+      "categoryName": "عقار",
+      "city": "الرياض",
+      "district": "السلامة",
+      "title": "استراحة نظيف",
+      "price": 800,
+      "negotiable": true,
+      "views": 1337,
+      "created": "2026-02-11",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2020"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1031",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "مكة",
+      "district": "النهضة",
+      "title": "سماعات ممتاز",
+      "price": 65000,
+      "negotiable": false,
+      "views": 211,
+      "created": "2026-02-06",
+      "seller": {
+        "name": "فهد",
+        "verified": false,
+        "memberSince": "2022"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1032",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "الخبر",
+      "district": "العليا",
+      "title": "آيباد بحالة ممتازة",
+      "price": 800,
+      "negotiable": true,
+      "views": 1466,
+      "created": "2026-01-23",
+      "seller": {
+        "name": "عبدالله",
+        "verified": false,
+        "memberSince": "2018"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1033",
+      "category": "services",
+      "categoryName": "خدمات",
+      "city": "مكة",
+      "district": "الملز",
+      "title": "تصميم بحالة ممتازة",
+      "price": 9800,
+      "negotiable": false,
+      "views": 1190,
+      "created": "2026-02-05",
+      "seller": {
+        "name": "فهد",
+        "verified": false,
+        "memberSince": "2019"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1034",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "الخبر",
+      "district": "السلامة",
+      "title": "آيفون مستعمل",
+      "price": 15000,
+      "negotiable": true,
+      "views": 426,
+      "created": "2026-02-07",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2024"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1035",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "جدة",
+      "district": "العليا",
+      "title": "سوناتا نظيف",
+      "price": 800,
+      "negotiable": true,
+      "views": 2236,
+      "created": "2026-02-02",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1036",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الطائف",
+      "district": "العليا",
+      "title": "مكتب نظيف",
+      "price": 65000,
+      "negotiable": true,
+      "views": 1259,
+      "created": "2026-02-11",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": false,
+        "memberSince": "2025"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1037",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الطائف",
+      "district": "السلامة",
+      "title": "سوناتا نظيف",
+      "price": 4500,
+      "negotiable": false,
+      "views": 2152,
+      "created": "2026-01-29",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2023"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1038",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "أبها",
+      "district": "السلامة",
+      "title": "سامسونج بحالة ممتازة",
+      "price": 2200,
+      "negotiable": true,
+      "views": 152,
+      "created": "2026-02-05",
+      "seller": {
+        "name": "هند",
+        "verified": false,
+        "memberSince": "2021"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1039",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "الرياض",
+      "district": "النهضة",
+      "title": "مكتب مستعمل",
+      "price": 150,
+      "negotiable": true,
+      "views": 994,
+      "created": "2026-02-07",
+      "seller": {
+        "name": "خالد",
+        "verified": true,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1040",
+      "category": "devices",
+      "categoryName": "أجهزة",
+      "city": "أبها",
+      "district": "الروضة",
+      "title": "سماعات جديد",
+      "price": 800,
+      "negotiable": true,
+      "views": 790,
+      "created": "2026-01-24",
+      "seller": {
+        "name": "فهد",
+        "verified": false,
+        "memberSince": "2018"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1041",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الرياض",
+      "district": "العليا",
+      "title": "سوناتا بحالة ممتازة",
+      "price": 35000,
+      "negotiable": true,
+      "views": 1410,
+      "created": "2026-02-06",
+      "seller": {
+        "name": "أبو محمد",
+        "verified": false,
+        "memberSince": "2023"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1042",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "جدة",
+      "district": "الملز",
+      "title": "كامري نظيف",
+      "price": 15000,
+      "negotiable": true,
+      "views": 730,
+      "created": "2026-01-30",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": true,
+        "memberSince": "2025"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1043",
+      "category": "furniture",
+      "categoryName": "أثاث",
+      "city": "أبها",
+      "district": "المروج",
+      "title": "غرفة نوم جديد",
+      "price": 4500,
+      "negotiable": true,
+      "views": 588,
+      "created": "2026-01-21",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": true,
+        "memberSince": "2018"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1044",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "المدينة",
+      "district": "السلامة",
+      "title": "كامري جديد",
+      "price": 35000,
+      "negotiable": true,
+      "views": 2116,
+      "created": "2026-02-05",
+      "seller": {
+        "name": "نورة",
+        "verified": true,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1045",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الطائف",
+      "district": "الملز",
+      "title": "أكورد نظيف",
+      "price": 500,
+      "negotiable": true,
+      "views": 2409,
+      "created": "2026-01-30",
+      "seller": {
+        "name": "أبو فهد",
+        "verified": false,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1046",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الطائف",
+      "district": "السلامة",
+      "title": "سوناتا بحالة ممتازة",
+      "price": 9800,
+      "negotiable": false,
+      "views": 589,
+      "created": "2026-02-06",
+      "seller": {
+        "name": "هند",
+        "verified": false,
+        "memberSince": "2016"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    },
+    {
+      "id": "L1047",
+      "category": "cars",
+      "categoryName": "سيارات",
+      "city": "الطائف",
+      "district": "السلامة",
+      "title": "هايلكس مستعمل",
+      "price": 0,
+      "negotiable": false,
+      "views": 342,
+      "created": "2026-01-30",
+      "seller": {
+        "name": "عبدالله",
+        "verified": true,
+        "memberSince": "2018"
+      },
+      "description": "وصف تجريبي للإعلان. يمكنك تعديل هذا لاحقاً عند ربط الموقع بقاعدة بيانات.\n\n- تفاصيل\n- ملاحظات\n- سبب البيع",
+      "images": [
+        "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1200&q=60",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=60"
+      ]
+    }
+  ]
+}
